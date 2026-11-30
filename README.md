@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Movie Success Classification and Clustering Using Machine Learning Techniques
 
 ## Project Overview
@@ -78,3 +79,9 @@ Okan Widanar
 Informatics Engineering
 
 Universitas Dian Nuswantoro
+=======
+Movie Quantum Project
+Data Mining Project: Movie Success Classification and Clustering
+
+Quantum Computing Project: Quantum Support Vector Machine (QSVM)
+>>>>>>> 2f08fd5532e391d0581c5e3e87205eea5ad8ec3f
