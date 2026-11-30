@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Movie Success Classification and Clustering Using Machine Learning Techniques
 
 ## Project Overview
